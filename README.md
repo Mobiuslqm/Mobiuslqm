@@ -3,6 +3,8 @@
 <!--
 **MobiusLqm/MobiusLqm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
+
+
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -14,6 +16,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Why do I do research?
+
+The mian reason: just love the infinite game of exploring, creating, and making a meaningful impact on the world.
+
 ## Research Philosophy:
 After working on several research projects, I remind myself to always adhere to these guiding principles:
 
